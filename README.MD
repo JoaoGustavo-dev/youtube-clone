@@ -22,6 +22,3 @@ O objetivo principal foi dominar o posicionamento de elementos e a responsividad
     - Google Fonts: Fonte Roboto.
     - Google Material Symbols: Biblioteca de ícones.
 
----
-
-Nota: Este projeto é apenas para fins educacionais. As imagens e marcas utilizadas (como as do canal Curso em Vídeo) pertencem aos seus respectivos donos e foram usadas apenas para demonstração visual.
