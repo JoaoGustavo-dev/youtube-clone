@@ -9,7 +9,7 @@ Acesse o projeto online: [https://admirable-raindrop-a59381.netlify.app](https:/
 ## Sobre o Projeto
 Este projeto foi desenvolvido como um desafio de Front-end para replicar a interface do YouTube.
 
-O objetivo principal foi dominar o posicionamento de elementos e a responsividade sem o uso de frameworks (como Bootstrap ou Tailwind), utilizando apenas CSS puro.
+O objetivo principal foi dominar o posicionamento de elementos sem responsividade, javascript e o uso de frameworks (como Bootstrap ou Tailwind), utilizando apenas CSS puro.
 
 ## Tecnologias Utilizadas
 
