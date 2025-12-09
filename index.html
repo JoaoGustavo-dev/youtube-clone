@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Youtube</title>
+    <link rel="icon" href="assets/new-ytlogo-removebg-preview.png" type="image.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="header">
+
+        <div class="header__left">
+            <button class="header__menu-btn">
+                <span class="material-symbols-outlined">menu</span>
+            </button>
+            <div class="header__logo-wrapper">
+                <a href="#" class="header__logo-wrapper">
+                    <img src="assets/youtube-removebg-preview.png" alt="YouTube" class="header__logo">
+                </a>
+            </div>
+        </div>
+
+        <div class="header__center">
+            <form class="search-bar">
+                <input type="text" placeholder="Pesquisar" class="research">
+                <button class="search-btn">
+                    <span class="material-symbols-outlined">search</span>
+                </button>
+            </form>
+            <button class="mic-btn">
+                <span class="material-symbols-outlined">mic</span>
+            </button>
+        </div>
+
+        <div class="header__right">
+            <button class="options">
+                <span class="material-symbols-outlined">more_vert</span>
+            </button>
+            <a href="#" class="login_btn-header">
+                <span class="material-symbols-outlined sidebar__icon">person</span>
+                <span class="login_btn-text-header">fazer login</span>
+            </a>
+        </div>
+    </header>
+
+    <div class="filter-bar">
+        <button class="filter-chip-tudo">Tudo</button>
+        <button class="filter-chip">Ao vivo</button>
+        <button class="filter-chip">Podcasts</button>
+        <button class="filter-chip">JavaScript</button>
+        <button class="filter-chip">Engenharia de software</button>
+        <button class="filter-chip">Programação</button>
+        <button class="filter-chip">Jogos</button>
+        <button class="filter-chip">Temporada</button>
+        <button class="filter-chip">Computação</button>
+        <button class="filter-chip">Música</button>
+        <button class="filter-chip">Mixes</button>
+        <button class="filter-chip">Computadores</button>
+        <button class="filter-chip">Ao vivo</button>
+        <button class="filter-chip">Python</button>
+        <button class="filter-chip">Enviados recentemente</button>
+        <button class="arrow-left">
+            <span class="material-symbols-outlined filter-arrow">chevron_forward</span>
+        </button>
+    </div>
+
+    <div class="page-conatiner">
+        <aside class="sidebar">
+
+            <nav class="sidebar__nav">
+
+                <a href="#" class="sidebar__item sidebar__item--active">
+                    <span class="material-symbols-outlined sidebar__icon">home</span>
+                    <span class="sidebar__text">Início</span>
+                </a>
+
+                <a href="#" class="sidebar__item">
+                    <span class="material-symbols-outlined sidebar__icon">movie</span>
+                    <span class="sidebar__text">Shorts</span>
+                </a>
+
+            </nav>
+
+            <hr class="sidebar__divider">
+
+            <nav class="sidebar__nav">
+
+                <a href="#" class="sidebar__item">
+                    <span class="material-symbols-outlined sidebar__icon">person</span>
+                    <span class="sidebar__text">Você</span>
+                </a>
+
+                <a href="#" class="sidebar__item">
+                    <span class="material-symbols-outlined sidebar__icon">history</span>
+                    <span class="sidebar__text">Histórico</span>
+                </a>
+            </nav>
+
+            <hr class="sidebar__divider">
+
+            <nav class="sidebar__nav">
+                <p class="text">Faça login para curtir vídeos, comentar e se inscrever.</p>
+                <div class="login">
+                    <a href="#" class="login_btn">
+                        <span class="material-symbols-outlined sidebar__icon">person</span>
+                        <span class="login_btn-text">fazer login</span>
+                    </a>
+                </div>
+            </nav>
+
+            <hr class="sidebar__divider">
+
+
+            <nav class="sidebar__nav">
+                <span class="explorer">Explorar</span>
+                <div class="explorer-container">
+                    <div class="explorer-items">
+                        <a href="#" class="sidebar__item">
+                            <span class="material-symbols-outlined">shopping_bag</span>
+                            <span class="sidebar__text">Shopping</span>
+                        </a>
+                        <a href="#" class="sidebar__item">
+                            <span class="material-symbols-outlined">music_note</span>
+                            <span class="sidebar__text">Música</span>
+                        </a>
+                        <a href="#" class="sidebar__item">
+                            <span class="material-symbols-outlined sidebar__icon">movie</span>
+                            <span class="sidebar__text">Filmes</span>
+                        </a>
+                        <a href="#" class="sidebar__item">
+                            <span class="material-symbols-outlined">keyboard_arrow_down</span>
+                            <span class="sidebar__text">Mostrar mais</span>
+                        </a>
+                    </div>
+                </div>
+            </nav>
+            <hr class="sidebar__divider">
+
+            <nav class="sidebar__nav">
+                <a href="#" class="sidebar__item">
+                    <span class="material-symbols-outlined">settings</span>
+                    <span class="sidebar__text">Configurações</span>
+                </a>
+                <a href="#" class="sidebar__item">
+                    <span class="material-symbols-outlined">flag</span>
+                    <span class="sidebar__text">Histórico de denúncias</span>
+                </a>
+                <a href="#" class="sidebar__item">
+                    <span class="material-symbols-outlined">help</span>
+                    <span class="sidebar__text">Ajuda</span>
+                </a>
+                <a href="#" class="sidebar__item">
+                    <span class="material-symbols-outlined">feedback</span>
+                    <span class="sidebar__text">Enviar Feedback</span>
+                </a>
+            </nav>
+
+            <hr class="sidebar__divider">
+
+            <nav class="sider__informations">
+                <a href="#" class="sidebar__item-information">
+                    <span class="text-information">Sobre</span>
+                </a>
+                <a href="#" class="sidebar__item-information">
+                    <span class="text-information">Imprensa</span>
+                </a>
+                <a href="#" class="sidebar__item-information">
+                    <span class="text-information">Direitos autorais</span>
+                </a>
+                <a href="#" class="sidebar__item-information">
+                    <span class="text-information">Entre em contato</span>
+                </a>
+                <a href="#" class="sidebar__item-information">
+                    <span class="text-information">Criadores de conteúdo</span>
+                </a>
+                <div class="publish">
+                <a href="#" class="sidebar__item-information">
+                    <span class="text-information">Publicidade</span>
+                </a>
+                <a href="#" class="sidebar__item-information">
+                    <span class="text-information">Desenvolvedores</span>
+                </a>
+                </div>
+            </nav>
+
+
+            <nav class="sider__informations">
+                <a href="#" class="sidebar__item-information">
+                    <span class="text-information">Termos</span>
+                </a>
+                <a href="#" class="sidebar__item-information">
+                    <span class="text-information">Privacidade</span>
+                </a>
+                <a href="#" class="sidebar__item-information">
+                    <span class="text-information">Política e segurança</span>
+                </a>
+                <a href="#" class="sidebar__item-information">
+                    <span class="text-information">Como funciona o youtube</span>
+                </a>
+                <a href="#" class="sidebar__item-information">
+                    <span class="text-information">Testar os novos recursos</span>
+                </a>
+            </nav>
+
+            <nav class="copyright">
+                <spanc class="google">© 2025 Google LLC</span>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <div class="videos-container">
+                <div class="video-card">
+                    <div class="thumbnail-box">
+                        <img src="assets/Aula02.png" alt="video do youtube" class="thumbnail">
+                    </div>
+                    <div class="video-details">
+                        <img src="assets/curso-em-video-logo.png" alt="logo do canal curso em vídeo"
+                            class="channel-avatar">
+                        <div class="video-information">
+                            <span class="video-text">Curso Python #02 - Para que serve o Python?</span>
+                            <div class="video-class">
+                                <span class="video-author">Curso em vídeo</span>
+                                <span class="material-symbols-outlined verified-icon">check_circle</span>
+                            </div>
+                            <span class="video-stats">3,9 mi de visualizações há 8 anos</span>
+                        </div>
+                        <button class="options"><span class="material-symbols-outlined">more_vert</span></button>
+                    </div>
+                </div>
+
+                <div class="video-card">
+                    <div class="thumbnail-box">
+                        <img src="assets/Aula02.png" alt="video do youtube" class="thumbnail">
+                    </div>
+                    <div class="video-details">
+                        <img src="assets/curso-em-video-logo.png" alt="logo do canal curso em vídeo"
+                            class="channel-avatar">
+                        <div class="video-information">
+                            <span class="video-text">Curso Python #02 - Para que serve o Python?</span>
+                            <div class="video-class">
+                                <span class="video-author">Curso em vídeo</span>
+                                <span class="material-symbols-outlined verified-icon">check_circle</span>
+                            </div>
+                            <span class="video-stats">3,9 mi de visualizações há 8 anos</span>
+                        </div>
+                        <button class="options"><span class="material-symbols-outlined">more_vert</span></button>
+                    </div>
+                </div>
+
+                <div class="video-card">
+                    <div class="thumbnail-box">
+                        <img src="assets/Aula02.png" alt="video do youtube" class="thumbnail">
+                    </div>
+                    <div class="video-details">
+                        <img src="assets/curso-em-video-logo.png" alt="logo do canal curso em vídeo"
+                            class="channel-avatar">
+                        <div class="video-information">
+                            <span class="video-text">Curso Python #02 - Para que serve o Python?</span>
+                            <div class="video-class">
+                                <span class="video-author">Curso em vídeo</span>
+                                <span class="material-symbols-outlined verified-icon">check_circle</span>
+                            </div>
+                            <span class="video-stats">3,9 mi de visualizações há 8 anos</span>
+                        </div>
+                        <button class="options"><span class="material-symbols-outlined">more_vert</span></button>
+                    </div>
+                </div>
+
+                <div class="video-card">
+                    <div class="thumbnail-box">
+                        <img src="assets/Aula02.png" alt="video do youtube" class="thumbnail">
+                    </div>
+                    <div class="video-details">
+                        <img src="assets/curso-em-video-logo.png" alt="logo do canal curso em vídeo"
+                            class="channel-avatar">
+                        <div class="video-information">
+                            <span class="video-text">Curso Python #02 - Para que serve o Python?</span>
+                            <div class="video-class">
+                                <span class="video-author">Curso em vídeo</span>
+                                <span class="material-symbols-outlined verified-icon">check_circle</span>
+                            </div>
+                            <span class="video-stats">3,9 mi de visualizações há 8 anos</span>
+                        </div>
+                        <button class="options"><span class="material-symbols-outlined">more_vert</span></button>
+                    </div>
+                </div>
+
+                <div class="video-card">
+                    <div class="thumbnail-box">
+                        <img src="assets/Aula02.png" alt="video do youtube" class="thumbnail">
+                    </div>
+                    <div class="video-details">
+                        <img src="assets/curso-em-video-logo.png" alt="logo do canal curso em vídeo"
+                            class="channel-avatar">
+                        <div class="video-information">
+                            <span class="video-text">Curso Python #02 - Para que serve o Python?</span>
+                            <div class="video-class">
+                                <span class="video-author">Curso em vídeo</span>
+                                <span class="material-symbols-outlined verified-icon">check_circle</span>
+                            </div>
+                            <span class="video-stats">3,9 mi de visualizações há 8 anos</span>
+                        </div>
+                        <button class="options"><span class="material-symbols-outlined">more_vert</span></button>
+                    </div>
+                </div>
+
+                <div class="video-card">
+                    <div class="thumbnail-box">
+                        <img src="assets/Aula02.png" alt="video do youtube" class="thumbnail">
+                    </div>
+                    <div class="video-details">
+                        <img src="assets/curso-em-video-logo.png" alt="logo do canal curso em vídeo"
+                            class="channel-avatar">
+                        <div class="video-information">
+                            <span class="video-text">Curso Python #02 - Para que serve o Python?</span>
+                            <div class="video-class">
+                                <span class="video-author">Curso em vídeo</span>
+                                <span class="material-symbols-outlined verified-icon">check_circle</span>
+                            </div>
+                            <span class="video-stats">3,9 mi de visualizações há 8 anos</span>
+                        </div>
+                        <button class="options"><span class="material-symbols-outlined">more_vert</span></button>
+                    </div>
+                </div>
+
+                <div class="video-card">
+                    <div class="thumbnail-box">
+                        <img src="assets/Aula02.png" alt="video do youtube" class="thumbnail">
+                    </div>
+                    <div class="video-details">
+                        <img src="assets/curso-em-video-logo.png" alt="logo do canal curso em vídeo"
+                            class="channel-avatar">
+                        <div class="video-information">
+                            <span class="video-text">Curso Python #02 - Para que serve o Python?</span>
+                            <div class="video-class">
+                                <span class="video-author">Curso em vídeo</span>
+                                <span class="material-symbols-outlined verified-icon">check_circle</span>
+                            </div>
+                            <span class="video-stats">3,9 mi de visualizações há 8 anos</span>
+                        </div>
+                        <button class="options"><span class="material-symbols-outlined">more_vert</span></button>
+                    </div>
+                </div>
+
+                <div class="video-card">
+                    <div class="thumbnail-box">
+                        <img src="assets/Aula02.png" alt="video do youtube" class="thumbnail">
+                    </div>
+                    <div class="video-details">
+                        <img src="assets/curso-em-video-logo.png" alt="logo do canal curso em vídeo"
+                            class="channel-avatar">
+                        <div class="video-information">
+                            <span class="video-text">Curso Python #02 - Para que serve o Python?</span>
+                            <div class="video-class">
+                                <span class="video-author">Curso em vídeo</span>
+                                <span class="material-symbols-outlined verified-icon">check_circle</span>
+                            </div>
+                            <span class="video-stats">3,9 mi de visualizações há 8 anos</span>
+                        </div>
+                        <button class="options"><span class="material-symbols-outlined">more_vert</span></button>
+                    </div>
+                </div>
+
+                <div class="video-card">
+                    <div class="thumbnail-box">
+                        <img src="assets/Aula02.png" alt="video do youtube" class="thumbnail">
+                    </div>
+                    <div class="video-details">
+                        <img src="assets/curso-em-video-logo.png" alt="logo do canal curso em vídeo"
+                            class="channel-avatar">
+                        <div class="video-information">
+                            <span class="video-text">Curso Python #02 - Para que serve o Python?</span>
+                            <div class="video-class">
+                                <span class="video-author">Curso em vídeo</span>
+                                <span class="material-symbols-outlined verified-icon">check_circle</span>
+                            </div>
+                            <span class="video-stats">3,9 mi de visualizações há 8 anos</span>
+                        </div>
+                        <button class="options"><span class="material-symbols-outlined">more_vert</span></button>
+                    </div>
+                </div>
+        </main>
+    </div>
+</body>
+
+
+</html>
